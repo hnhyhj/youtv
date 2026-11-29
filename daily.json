@@ -1,10 +1,58 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29T07:31:31Z",
+  "generated": "2026-11-29T20:35:37Z",
   "events": [
     "戴维斯杯八强赛"
   ],
   "items": [
+    {
+      "id": "xxPKGIDU_3g",
+      "title": "BIH 🇧🇦 v LTU 🇱🇹 | Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-29T19:49:47+00:00"
+    },
+    {
+      "id": "btEITMySfa4",
+      "title": "Spain 🇪🇸 v Greece 🇬🇷 | Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-29T19:13:04+00:00"
+    },
+    {
+      "id": "2WwcwogiNSY",
+      "title": "Ukraine 🇺🇦 v Montenegro 🇲🇪 | Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-29T19:03:47+00:00"
+    },
+    {
+      "id": "Nqx-49ocPZ8",
+      "title": "Saudi Arabia 🇸🇦 v Korea 🇰🇷 | Highlights | FIBA Basketball World Cup 2027 Asian Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-29T18:52:55+00:00"
+    },
+    {
+      "id": "zgj2IxpJRwo",
+      "title": "Türkiye 🇹🇷 v Iceland 🇮🇸 | Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-29T18:10:09+00:00"
+    },
+    {
+      "id": "upNdc0wKRlM",
+      "title": "Georgia 🇬🇪 v Portugal 🇵🇹 | Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-29T17:57:13+00:00"
+    },
     {
       "id": "MIK8gC-Yjwg",
       "title": "EXTENDED: 76ERS at ROCKETS | FULL GAME HIGHLIGHTS | November 28, 2026",
@@ -28,54 +76,6 @@
       "event": "NBA 最新集锦",
       "kind": "集锦",
       "published": "2026-11-29T03:44:58+00:00"
-    },
-    {
-      "id": "nxDJTM1Fq04",
-      "title": "Colombia 🇨🇴 v Dominican Republic 🇩🇴 | Ext. Highlights | FIBA Basketball World Cup 2027 Americas Qual",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-29T03:10:26+00:00"
-    },
-    {
-      "id": "ei5XAhK4JeY",
-      "title": "Brazil 🇧🇷 v United States 🇺🇸 | Ext. Highlights | FIBA Basketball World Cup 2027 Americas Qualifiers",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-29T01:10:08+00:00"
-    },
-    {
-      "id": "CtVcKmIsIbU",
-      "title": "Chile 🇨🇱 v Mexico 🇲🇽 | Extended Highlights | FIBA Basketball World Cup 2027 Americas Qualifiers",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-29T00:10:03+00:00"
-    },
-    {
-      "id": "0LXcfV0pj8M",
-      "title": "Poland 🇵🇱 v Croatia 🇭🇷 | Extended Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-28T21:45:37+00:00"
-    },
-    {
-      "id": "YAK6bAAUogs",
-      "title": "Slovenia 🇸🇮 v Finland 🇫🇮 | Extended Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-28T21:30:12+00:00"
-    },
-    {
-      "id": "zkhcbSPRx4w",
-      "title": "Netherlands 🇳🇱 v Israel 🇮🇱 | Extended Highlights | FIBA Basketball World Cup 2027 European Qualif.",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-28T21:00:02+00:00"
     },
     {
       "id": "5OGCtJLsGpI",
