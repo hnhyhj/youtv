@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "about": "赛事日历：由 Claude 每周更新。每日列表脚本按这里的赛事去官方频道找当天的集锦和全场回放。",
   "words": {
     "include_any": [
@@ -112,7 +112,7 @@
       "match_any": [
         "nba cup"
       ],
-      "note": "四分之一决赛 12/4–5，半决赛 12/8–9，冠军赛 12/11"
+      "note": "四分之一决赛 12/4–5，半决赛 12/8–9（主场），冠军赛 12/11 印第安纳波利斯"
     },
     {
       "name": "BWF World Tour Finals 2026",
@@ -126,7 +126,7 @@
       "match_any": [
         "world tour finals"
       ],
-      "note": "杭州"
+      "note": "杭州；小组赛 12/9–11，半决赛 12/12，决赛 12/13"
     },
     {
       "name": "WTT Finals Hong Kong 2026",
@@ -140,21 +140,19 @@
       "match_any": [
         "wtt finals"
       ],
-      "note": "香港启德主场馆"
+      "note": "香港启德体育园启德主场馆"
     },
     {
-      "name": "Samsung Cup 2026",
-      "name_zh": "三星杯世界围棋大师赛",
-      "sport": "围棋",
-      "start": "2026-11-10",
-      "end": "2026-11-20",
-      "channels": [
-        "UCXC_VzROvw4AjQtmDkaldXQ"
-      ],
+      "name": "United Cup 2027",
+      "name_zh": "联合杯",
+      "sport": "网球",
+      "start": "2027-01-01",
+      "end": "2027-01-10",
+      "channels": [],
       "match_any": [
-        "三星杯"
+        "united cup"
       ],
-      "note": "明玥谈棋有中文讲解"
+      "note": "珀斯、悉尼；决赛 1/10 在悉尼。官方频道待确认"
     }
   ],
   "sources": {
