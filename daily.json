@@ -1,41 +1,73 @@
 {
-  "date": "2026-11-30",
-  "generated": "2026-11-30T08:29:19Z",
+  "date": "2026-12-01",
+  "generated": "2026-12-01T02:13:32Z",
   "events": [
     "戴维斯杯八强赛"
   ],
   "items": [
     {
-      "id": "fkjrks5Jc_c",
-      "title": "Syria 🇸🇾 v New Zealand 🇳🇿 | Extended Highlights | FIBA Basketball World Cup 2027 Asian Qualifiers",
+      "id": "oRBywZlzs9M",
+      "title": "Puerto Rico 🇵🇷 v Uruguay 🇺🇾 | Ext. Highlights | FIBA Basketball World Cup 2027 Americas Qualifiers",
       "sport": "篮球",
       "event": "FIBA 最新集锦",
       "kind": "集锦",
-      "published": "2026-11-30T08:00:03+00:00"
+      "published": "2026-12-01T02:10:14+00:00"
     },
     {
-      "id": "xWR4FFnxr2U",
-      "title": "EXTENDED: CLIPPERS at WARRIORS | FULL GAME HIGHLIGHTS | November 29, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-30T05:35:25+00:00"
-    },
-    {
-      "id": "Kwlsgm6qUMo",
-      "title": "TIMBERWOLVES at KINGS | FULL GAME HIGHLIGHTS | November 29, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-30T04:37:04+00:00"
-    },
-    {
-      "id": "jSmq-5FaKOo",
-      "title": "Puerto Rico 🇵🇷 v Uruguay 🇺🇾 | Highlights | FIBA Basketball World Cup 2027 Americas Qualifiers",
+      "id": "OO_6zpXQQz4",
+      "title": "Brazil 🇧🇷 v Mexico 🇲🇽 | Highlights | FIBA Basketball World Cup 2027 Americas Qualifiers",
       "sport": "篮球",
       "event": "FIBA 最新集锦",
       "kind": "集锦",
-      "published": "2026-11-30T02:52:47+00:00"
+      "published": "2026-12-01T01:53:53+00:00"
+    },
+    {
+      "id": "iA8h8IKFJhc",
+      "title": "Chile 🇨🇱 v Dominican Republic 🇩🇴 | Highlights | FIBA Basketball World Cup 2027 Americas Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-12-01T01:28:11+00:00"
+    },
+    {
+      "id": "vPd_GrSllbQ",
+      "title": "Panama 🇵🇦 v Bahamas 🇧🇸 | Extended Highlights | FIBA Basketball World Cup 2027 Americas Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-12-01T01:10:18+00:00"
+    },
+    {
+      "id": "Yl0WJXI9xWk",
+      "title": "Argentina 🇦🇷 v Canada 🇨🇦 | Extended Highlights | FIBA Basketball World Cup 2027 Americas Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-30T23:10:08+00:00"
+    },
+    {
+      "id": "a2gtqSxFMfY",
+      "title": "France 🇫🇷 v Sweden 🇸🇪 | Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
+      "sport": "篮球",
+      "event": "FIBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-30T22:32:15+00:00"
+    },
+    {
+      "id": "AHD5YemzXjA",
+      "title": "The First Chinese Champion in China Open History 🏆 Zheng Qinwen vs. Mirra Andreeva | WTA Full Match",
+      "sport": "网球",
+      "event": "WTA 最新集锦",
+      "kind": "全场",
+      "published": "2026-11-30T17:50:08+00:00"
+    },
+    {
+      "id": "Bg_nTd4hSCM",
+      "title": "柯洁农心杯前夜送温暖（上）：激斗屠晓宇，仅58手的离奇短对局！【明玥谈棋】",
+      "sport": "围棋",
+      "event": "明玥谈棋 最新集锦",
+      "kind": "集锦",
+      "published": "2026-11-30T10:00:07+00:00"
     },
     {
       "id": "5OGCtJLsGpI",
@@ -44,22 +76,6 @@
       "event": "明玥谈棋 最新集锦",
       "kind": "集锦",
       "published": "2026-11-28T10:00:03+00:00"
-    },
-    {
-      "id": "_b1IJzrGEzo",
-      "title": "An Impressive Performance 🤩 Leylah Fernandez vs. Talia Gibson 2026 Singapore Final | WTA Full Match",
-      "sport": "网球",
-      "event": "WTA 最新集锦",
-      "kind": "全场",
-      "published": "2026-11-27T13:00:12+00:00"
-    },
-    {
-      "id": "9EFesieJlKE",
-      "title": "围棋神迹：最高级别名局，棋道巅峰纪录！杉内寿子96岁传世佳作！【明玥谈棋】",
-      "sport": "围棋",
-      "event": "明玥谈棋 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-27T10:00:31+00:00"
     }
   ]
 }
