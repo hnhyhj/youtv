@@ -1,47 +1,41 @@
 {
-  "date": "2026-12-03",
-  "generated": "2026-12-03T07:30:04Z",
-  "events": [],
+  "date": "2026-12-04",
+  "generated": "2026-12-04T07:57:56Z",
+  "events": [
+    "NBA 杯淘汰赛"
+  ],
   "items": [
     {
-      "id": "3C1q0M6AMNs",
-      "title": "TIMBERWOLVES at CLIPPERS | FULL GAME HIGHLIGHTS | December 2, 2026",
+      "id": "9IcE1hjTQhA",
+      "title": "EXTENDED: WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
       "sport": "篮球",
       "event": "NBA 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-03T06:15:58+00:00"
+      "published": "2026-12-04T05:57:33+00:00"
     },
     {
-      "id": "49q_S8kO7js",
-      "title": "EXTENDED: MAGIC at MAVERICKS | FULL GAME HIGHLIGHTS | December 2, 2026",
+      "id": "KDT-_WL_TK8",
+      "title": "JAZZ at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 3, 2026",
       "sport": "篮球",
       "event": "NBA 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-03T05:45:04+00:00"
+      "published": "2026-12-04T05:44:37+00:00"
     },
     {
-      "id": "HQgApg5qld8",
-      "title": "EXTENDED: RAPTORS at SPURS | FULL GAME HIGHLIGHTS | December 2, 2026",
+      "id": "buvwyeLqkQw",
+      "title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | December 3, 2026",
       "sport": "篮球",
       "event": "NBA 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-03T05:44:15+00:00"
+      "published": "2026-12-04T03:47:14+00:00"
     },
     {
-      "id": "aTNYdm-jDv0",
-      "title": "EXTENDED: LAKERS at PELICANS | FULL GAME HIGHLIGHTS | December 2, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
+      "id": "X4LaMsB--RY",
+      "title": "最新农心杯：一力辽一着不慎两方受敌，卞相壹三面出击取四连胜！【明玥谈棋】",
+      "sport": "围棋",
+      "event": "明玥谈棋 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-03T05:42:30+00:00"
-    },
-    {
-      "id": "QbX3NjG2auE",
-      "title": "KINGS at SUNS | FULL GAME HIGHLIGHTS | December 2, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-03T04:42:57+00:00"
+      "published": "2026-12-03T10:00:31+00:00"
     },
     {
       "id": "3iqxagN6ALg",
@@ -66,22 +60,6 @@
       "event": "明玥谈棋 最新集锦",
       "kind": "集锦",
       "published": "2026-12-01T10:36:33+00:00"
-    },
-    {
-      "id": "AHD5YemzXjA",
-      "title": "The First Chinese Champion in China Open History 🏆 Zheng Qinwen vs. Mirra Andreeva | WTA Full Match",
-      "sport": "网球",
-      "event": "WTA 最新集锦",
-      "kind": "全场",
-      "published": "2026-11-30T17:50:08+00:00"
-    },
-    {
-      "id": "Bg_nTd4hSCM",
-      "title": "柯洁农心杯前夜送温暖（上）：激斗屠晓宇，仅58手的离奇短对局！【明玥谈棋】",
-      "sport": "围棋",
-      "event": "明玥谈棋 最新集锦",
-      "kind": "集锦",
-      "published": "2026-11-30T10:00:07+00:00"
     }
   ]
 }
