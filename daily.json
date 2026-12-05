@@ -1,10 +1,18 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T07:51:57Z",
+  "generated": "2026-12-05T20:33:27Z",
   "events": [
     "NBA 杯淘汰赛"
   ],
   "items": [
+    {
+      "id": "3yzuH9mJBuw",
+      "title": "EXTENDED: SPURS at MAVERICKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
+      "sport": "篮球",
+      "event": "NBA 杯淘汰赛",
+      "kind": "集锦",
+      "published": "2026-12-05T07:50:32+00:00"
+    },
     {
       "id": "YnqHfi-apZ4",
       "title": "Victor Wembanyama DOMINATED with 40 PTS in NBA Cup Quarterfinal vs Mavericks | December 4, 2026",
@@ -12,14 +20,6 @@
       "event": "NBA 杯淘汰赛",
       "kind": "集锦",
       "published": "2026-12-05T05:57:30+00:00"
-    },
-    {
-      "id": "ZETZA0JPqFg",
-      "title": "EXTENDED: 76ERS at HAWKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
-      "sport": "篮球",
-      "event": "NBA 杯淘汰赛",
-      "kind": "集锦",
-      "published": "2026-12-05T05:45:28+00:00"
     }
   ]
 }
