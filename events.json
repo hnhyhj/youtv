@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "about": "赛事日历：由 Claude 每周更新。每日列表脚本按这里的赛事去官方频道找当天的集锦和全场回放。",
   "words": {
     "include_any": [
@@ -89,16 +89,17 @@
   ],
   "events": [
     {
-      "name": "Davis Cup Final 8",
-      "name_zh": "戴维斯杯八强赛",
-      "sport": "网球",
-      "start": "2026-11-24",
-      "end": "2026-11-29",
+      "name": "9th Wu Qingyuan Cup World Women's Go Championship",
+      "name_zh": "吴清源杯世界女子围棋公开赛",
+      "sport": "围棋",
+      "start": "2026-12-03",
+      "end": "2026-12-10",
       "channels": [],
       "match_any": [
-        "davis cup"
+        "吴清源杯",
+        "wu qingyuan"
       ],
-      "note": "没有找到官方 YouTube 频道"
+      "note": "第九届总决赛，福州；三番棋决赛 12/8 起。YouTube 无稳定官方来源"
     },
     {
       "name": "Emirates NBA Cup Knockout Rounds",
@@ -112,7 +113,7 @@
       "match_any": [
         "nba cup"
       ],
-      "note": "四分之一决赛 12/4–5，半决赛 12/8–9（主场），冠军赛 12/11 印第安纳波利斯"
+      "note": "四分之一决赛 12/4–5，半决赛 12/8–9（主场），冠军赛 12/11 印第安纳波利斯 Hinkle Fieldhouse"
     },
     {
       "name": "BWF World Tour Finals 2026",
@@ -140,19 +141,19 @@
       "match_any": [
         "wtt finals"
       ],
-      "note": "香港启德体育园启德主场馆"
+      "note": "香港启德体育园启德主场馆；混双决赛 12/12，男女单决赛 12/13"
     },
     {
       "name": "United Cup 2027",
       "name_zh": "联合杯",
       "sport": "网球",
-      "start": "2027-01-01",
+      "start": "2026-12-31",
       "end": "2027-01-10",
       "channels": [],
       "match_any": [
         "united cup"
       ],
-      "note": "珀斯、悉尼；决赛 1/10 在悉尼。官方频道待确认"
+      "note": "珀斯、悉尼；12/31 开赛，决赛 1/10 在悉尼。官方频道待确认"
     }
   ],
   "sources": {
