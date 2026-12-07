@@ -1,25 +1,65 @@
 {
-  "date": "2026-12-06",
-  "generated": "2026-12-06T07:39:37Z",
+  "date": "2026-12-07",
+  "generated": "2026-12-07T08:20:01Z",
   "events": [
     "NBA 杯淘汰赛"
   ],
   "items": [
     {
-      "id": "Y6f5z-7N2zs",
-      "title": "EXTENDED: GRIZZLIES at TRAIL BLAZERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
+      "id": "YFMe6D7IuKY",
+      "title": "EXTENDED: LAKERS at THUNDER | FULL GAME HIGHLIGHTS | December 6, 2026",
       "sport": "篮球",
-      "event": "NBA 杯淘汰赛",
+      "event": "NBA 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-06T06:17:37+00:00"
+      "published": "2026-12-07T04:55:50+00:00"
     },
     {
-      "id": "SX6K9DxiW2M",
-      "title": "EXTENDED: CELTICS at PISTONS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
+      "id": "1cYzpBJIACA",
+      "title": "KINGS at NUGGETS | FULL GAME HIGHLIGHTS | December 6, 2026",
       "sport": "篮球",
-      "event": "NBA 杯淘汰赛",
+      "event": "NBA 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-06T05:28:38+00:00"
+      "published": "2026-12-07T04:36:43+00:00"
+    },
+    {
+      "id": "tLZRkWccOa4",
+      "title": "CLIPPERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "sport": "篮球",
+      "event": "NBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-12-07T02:56:45+00:00"
+    },
+    {
+      "id": "QstK_4blFbs",
+      "title": "WIZARDS at KNICKS | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "sport": "篮球",
+      "event": "NBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-12-07T02:01:29+00:00"
+    },
+    {
+      "id": "Ap_XjK9DX3A",
+      "title": "MAGIC at CAVALIERS | FULL GAME HIGHLIGHTS | December 6, 2026",
+      "sport": "篮球",
+      "event": "NBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-12-07T01:59:03+00:00"
+    },
+    {
+      "id": "lZJweVTC-zQ",
+      "title": "An Incredible Title Defense 🏆 Elena Rybakina vs. Leylah Fernandez 2026 Ningbo Final | WTA Full Match",
+      "sport": "网球",
+      "event": "WTA 最新集锦",
+      "kind": "全场",
+      "published": "2026-12-04T13:00:07+00:00"
+    },
+    {
+      "id": "WHeRHObcD4s",
+      "title": "最新农心杯：布局半神卞相壹先硬后怂，中盘逆天芝野虎丸狂野屠龙！【明玥谈棋】",
+      "sport": "围棋",
+      "event": "明玥谈棋 最新集锦",
+      "kind": "集锦",
+      "published": "2026-12-04T10:00:10+00:00"
     }
   ]
 }
