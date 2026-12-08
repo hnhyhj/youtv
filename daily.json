@@ -1,65 +1,26 @@
 {
-  "date": "2026-12-07",
-  "generated": "2026-12-07T08:20:01Z",
+  "date": "2026-12-08",
+  "generated": "2026-12-08T02:05:06Z",
   "events": [
+    "吴清源杯世界女子围棋公开赛",
     "NBA 杯淘汰赛"
   ],
   "items": [
     {
-      "id": "YFMe6D7IuKY",
-      "title": "EXTENDED: LAKERS at THUNDER | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-07T04:55:50+00:00"
-    },
-    {
-      "id": "1cYzpBJIACA",
-      "title": "KINGS at NUGGETS | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-07T04:36:43+00:00"
-    },
-    {
-      "id": "tLZRkWccOa4",
-      "title": "CLIPPERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-07T02:56:45+00:00"
-    },
-    {
-      "id": "QstK_4blFbs",
-      "title": "WIZARDS at KNICKS | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-07T02:01:29+00:00"
-    },
-    {
-      "id": "Ap_XjK9DX3A",
-      "title": "MAGIC at CAVALIERS | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-07T01:59:03+00:00"
-    },
-    {
-      "id": "lZJweVTC-zQ",
-      "title": "An Incredible Title Defense 🏆 Elena Rybakina vs. Leylah Fernandez 2026 Ningbo Final | WTA Full Match",
+      "id": "Ko4fsBGV_fE",
+      "title": "Her First WTA 1000 Title 🤩 Jessica Pegula vs. Ons Jabeur 2022 Madrid Final | WTA Full Match",
       "sport": "网球",
       "event": "WTA 最新集锦",
       "kind": "全场",
-      "published": "2026-12-04T13:00:07+00:00"
+      "published": "2026-12-07T13:00:05+00:00"
     },
     {
-      "id": "WHeRHObcD4s",
-      "title": "最新农心杯：布局半神卞相壹先硬后怂，中盘逆天芝野虎丸狂野屠龙！【明玥谈棋】",
+      "id": "Cu2vmUD4pro",
+      "title": "最新吴清源杯：吴侑珍偷鸡蚀米反掉陷阱，於之莹控鹤擒龙无解控盘！【明玥谈棋】",
       "sport": "围棋",
       "event": "明玥谈棋 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-04T10:00:10+00:00"
+      "published": "2026-12-07T10:00:24+00:00"
     }
   ]
 }
