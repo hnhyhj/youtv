@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-10T22:52:07Z",
+  "date": "2026-12-11",
+  "generated": "2026-12-11T15:12:40Z",
   "events": [
     "吴清源杯世界女子围棋公开赛",
     "NBA 杯淘汰赛",
@@ -9,60 +9,76 @@
   ],
   "items": [
     {
-      "id": "Ji0a92EQKT4",
-      "title": "HSBC BWF World Tour Finals 2026 | Tan/Muralitharan (MAS) [1] vs Pratiwi/Ramadhanti (INA) [7]",
+      "id": "WKDr81YSt4g",
+      "title": "HSBC BWF World Tour Finals 2026 | Pratiwi/Ramadhanti (INA) [7] vs Baek/Lee (KOR) [8] | Group A",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-10T14:36:37+00:00"
+      "published": "2026-12-11T15:05:51+00:00"
     },
     {
-      "id": "2XHSqduxgqs",
-      "title": "HSBC BWF World Tour Finals 2026 | Kunlavut Vitidsarn (THA) [4] vs Alex Lanier (FRA) [8] | Group B",
-      "sport": "羽毛球",
-      "event": "BWF 世界巡回赛总决赛",
-      "kind": "集锦",
-      "published": "2026-12-10T14:32:28+00:00"
-    },
-    {
-      "id": "eU3K9WCNdKo",
-      "title": "LIVE! | Day 2 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Session 2",
+      "id": "Hzc8Ni6-4C8",
+      "title": "LIVE! | Day 3 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Session 2",
       "sport": "乒乓球",
       "event": "WTT 总决赛",
       "kind": "集锦",
-      "published": "2026-12-10T14:12:04+00:00"
+      "published": "2026-12-11T13:46:04+00:00"
     },
     {
-      "id": "n7LAHdE0ceU",
-      "title": "HSBC BWF World Tour Finals 2026 | Iwanaga/Nakanishi (JPN) [3] vs Baek/Lee (KOR) [8] | Group A",
+      "id": "2G7jue-WP2Q",
+      "title": "HSBC BWF World Tour Finals 2026 | Christo Popov (FRA) [1] vs Alwi Farhan (INA) [3] | Group A",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-10T13:27:39+00:00"
+      "published": "2026-12-11T13:33:55+00:00"
     },
     {
-      "id": "Zpw4-mFdXn8",
-      "title": "HSBC BWF World Tour Finals 2026 | Anders Antonsen (DEN) [2] vs Lakshya Sen (IND) [6] | Group B",
+      "id": "gD2pryGkM24",
+      "title": "HSBC BWF World Tour Finals 2026 | Victor Lai (CAN) [5] vs Chou Tien Chen (TPE) [7] | Group A",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-10T13:10:21+00:00"
+      "published": "2026-12-11T13:14:41+00:00"
     },
     {
-      "id": "w22pt6tlKO8",
-      "title": "HSBC BWF World Tour Finals 2026 | Feng/Huang (CHN) [1] vs Ye/Chan (TPE) [5] | Group A",
+      "id": "Z7_kG83YT54",
+      "title": "HSBC BWF World Tour Finals 2026 | Hsu/Lin (TPE) [5] vs Stoeva/Stoeva (BUL) [6] | Group B",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-10T12:19:20+00:00"
+      "published": "2026-12-11T12:11:54+00:00"
     },
     {
-      "id": "LWAsheut26k",
-      "title": "HSBC BWF World Tour Finals 2026 | Christiansen/Bøje (DEN) [3] vs Puavaranukroh/Paewsampran (THA) [7]",
+      "id": "kfsghqM7F3k",
+      "title": "HSBC BWF World Tour Finals 2026 | Anders Antonsen (DEN) [2] v Kunlavut Vitidsarn (THA) [4] | Group B",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-10T11:38:30+00:00"
+      "published": "2026-12-11T11:53:57+00:00"
+    },
+    {
+      "id": "BH1Vdlz1Dr4",
+      "title": "HSBC BWF World Tour Finals 2026 | Fukushima/Matsumoto (JPN) [2] vs Liu/Tan (CHN) [4] | Group B",
+      "sport": "羽毛球",
+      "event": "BWF 世界巡回赛总决赛",
+      "kind": "集锦",
+      "published": "2026-12-11T10:54:09+00:00"
+    },
+    {
+      "id": "3xtiejv7mn4",
+      "title": "HSBC BWF World Tour Finals 2026 | Tan/Muralitharan (MAS) [1] v Iwanaga/Nakanishi (JPN) [3] | Group A",
+      "sport": "羽毛球",
+      "event": "BWF 世界巡回赛总决赛",
+      "kind": "集锦",
+      "published": "2026-12-11T08:49:38+00:00"
+    },
+    {
+      "id": "x-PZaYlDdCs",
+      "title": "LIVE! | Day 3 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Session 1",
+      "sport": "乒乓球",
+      "event": "WTT 总决赛",
+      "kind": "集锦",
+      "published": "2026-12-11T08:17:48+00:00"
     }
   ]
 }
