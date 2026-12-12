@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated": "2026-12-11T15:12:40Z",
+  "date": "2026-12-12",
+  "generated": "2026-12-12T09:39:24Z",
   "events": [
     "吴清源杯世界女子围棋公开赛",
     "NBA 杯淘汰赛",
@@ -9,76 +9,68 @@
   ],
   "items": [
     {
-      "id": "WKDr81YSt4g",
-      "title": "HSBC BWF World Tour Finals 2026 | Pratiwi/Ramadhanti (INA) [7] vs Baek/Lee (KOR) [8] | Group A",
-      "sport": "羽毛球",
-      "event": "BWF 世界巡回赛总决赛",
-      "kind": "集锦",
-      "published": "2026-12-11T15:05:51+00:00"
-    },
-    {
-      "id": "Hzc8Ni6-4C8",
-      "title": "LIVE! | Day 3 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Session 2",
+      "id": "ysLNRVkVYzE",
+      "title": "LIVE! | Day 4 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Session 1",
       "sport": "乒乓球",
       "event": "WTT 总决赛",
       "kind": "集锦",
-      "published": "2026-12-11T13:46:04+00:00"
+      "published": "2026-12-12T09:07:47+00:00"
     },
     {
-      "id": "2G7jue-WP2Q",
-      "title": "HSBC BWF World Tour Finals 2026 | Christo Popov (FRA) [1] vs Alwi Farhan (INA) [3] | Group A",
+      "id": "Q8sE2hvK_Rw",
+      "title": "HSBC BWF World Tour Finals 2026 | Christiansen/Bøje (DEN) [3] vs Gicquel/Delrue (FRA) [4] | SF",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-11T13:33:55+00:00"
+      "published": "2026-12-12T07:27:48+00:00"
     },
     {
-      "id": "gD2pryGkM24",
-      "title": "HSBC BWF World Tour Finals 2026 | Victor Lai (CAN) [5] vs Chou Tien Chen (TPE) [7] | Group A",
+      "id": "RCxYLanQmNA",
+      "title": "HSBC BWF World Tour Finals 2026 | Feng/Huang (CHN) [1] vs Koga/Saito (JPN) [6] | Semifinals",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-11T13:14:41+00:00"
+      "published": "2026-12-12T06:29:55+00:00"
     },
     {
-      "id": "Z7_kG83YT54",
-      "title": "HSBC BWF World Tour Finals 2026 | Hsu/Lin (TPE) [5] vs Stoeva/Stoeva (BUL) [6] | Group B",
+      "id": "mB21vfZ5-1A",
+      "title": "EXTENDED: SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GAME HIGHLIGHTS |",
+      "sport": "篮球",
+      "event": "NBA 杯淘汰赛",
+      "kind": "集锦",
+      "published": "2026-12-12T05:40:35+00:00"
+    },
+    {
+      "id": "PNkULEZJ33o",
+      "title": "HSBC BWF World Tour Finals 2026 | Chen Yu Fei (CHN) [4] vs Tomoka Miyazaki (JPN) [5] | Semifinals",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-11T12:11:54+00:00"
+      "published": "2026-12-12T05:36:09+00:00"
     },
     {
-      "id": "kfsghqM7F3k",
-      "title": "HSBC BWF World Tour Finals 2026 | Anders Antonsen (DEN) [2] v Kunlavut Vitidsarn (THA) [4] | Group B",
+      "id": "Dl20N4Fv2WE",
+      "title": "HSBC BWF World Tour Finals 2026 | Goh/Izzuddin (MAS) [1] vs Chen/Liu (CHN) [8] | Semifinals",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-11T11:53:57+00:00"
+      "published": "2026-12-12T04:21:53+00:00"
     },
     {
-      "id": "BH1Vdlz1Dr4",
-      "title": "HSBC BWF World Tour Finals 2026 | Fukushima/Matsumoto (JPN) [2] vs Liu/Tan (CHN) [4] | Group B",
+      "id": "Z_S-ZyedNdc",
+      "title": "SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GAME HIGHLIGHTS | December 11, 2026",
+      "sport": "篮球",
+      "event": "NBA 杯淘汰赛",
+      "kind": "集锦",
+      "published": "2026-12-12T04:05:39+00:00"
+    },
+    {
+      "id": "pFTNRP1SnKk",
+      "title": "HSBC BWF World Tour Finals 2026 | Akane Yamaguchi (JPN) [1] vs Wang Zhi Yi (CHN) [3] | Semifinals",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-11T10:54:09+00:00"
-    },
-    {
-      "id": "3xtiejv7mn4",
-      "title": "HSBC BWF World Tour Finals 2026 | Tan/Muralitharan (MAS) [1] v Iwanaga/Nakanishi (JPN) [3] | Group A",
-      "sport": "羽毛球",
-      "event": "BWF 世界巡回赛总决赛",
-      "kind": "集锦",
-      "published": "2026-12-11T08:49:38+00:00"
-    },
-    {
-      "id": "x-PZaYlDdCs",
-      "title": "LIVE! | Day 3 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Session 1",
-      "sport": "乒乓球",
-      "event": "WTT 总决赛",
-      "kind": "集锦",
-      "published": "2026-12-11T08:17:48+00:00"
+      "published": "2026-12-12T03:23:21+00:00"
     }
   ]
 }
