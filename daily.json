@@ -1,76 +1,43 @@
 {
-  "date": "2026-12-12",
-  "generated": "2026-12-12T09:39:24Z",
+  "date": "2026-12-13",
+  "generated": "2026-12-13T04:31:31Z",
   "events": [
-    "吴清源杯世界女子围棋公开赛",
     "NBA 杯淘汰赛",
     "BWF 世界巡回赛总决赛",
     "WTT 总决赛"
   ],
   "items": [
     {
-      "id": "ysLNRVkVYzE",
-      "title": "LIVE! | Day 4 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Session 1",
+      "id": "nfUboUqX9WY",
+      "title": "HSBC BWF World Tour Finals 2026 | Anders Antonsen (DEN) [2] vs Lakshya Sen (IND) [6] | Semifinals",
+      "sport": "羽毛球",
+      "event": "BWF 世界巡回赛总决赛",
+      "kind": "集锦",
+      "published": "2026-12-12T15:54:58+00:00"
+    },
+    {
+      "id": "P6YRH5tB9Dg",
+      "title": "LIVE! | Day 5 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Semifinals",
       "sport": "乒乓球",
       "event": "WTT 总决赛",
       "kind": "集锦",
-      "published": "2026-12-12T09:07:47+00:00"
+      "published": "2026-12-12T15:36:57+00:00"
     },
     {
-      "id": "Q8sE2hvK_Rw",
-      "title": "HSBC BWF World Tour Finals 2026 | Christiansen/Bøje (DEN) [3] vs Gicquel/Delrue (FRA) [4] | SF",
+      "id": "VbFz0mKiw3E",
+      "title": "HSBC BWF World Tour Finals 2026 | Baek/Lee (KOR) [8] vs Fukushima/Matsumoto (JPN) [2] | Semifinals",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-12T07:27:48+00:00"
+      "published": "2026-12-12T14:56:13+00:00"
     },
     {
-      "id": "RCxYLanQmNA",
-      "title": "HSBC BWF World Tour Finals 2026 | Feng/Huang (CHN) [1] vs Koga/Saito (JPN) [6] | Semifinals",
+      "id": "zsJi1suYkZU",
+      "title": "HSBC BWF World Tour Finals 2026 | Alwi Farhan (INA) [3] vs Chou Tien Chen (TPE) [7] | Semifinals",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-12T06:29:55+00:00"
-    },
-    {
-      "id": "mB21vfZ5-1A",
-      "title": "EXTENDED: SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GAME HIGHLIGHTS |",
-      "sport": "篮球",
-      "event": "NBA 杯淘汰赛",
-      "kind": "集锦",
-      "published": "2026-12-12T05:40:35+00:00"
-    },
-    {
-      "id": "PNkULEZJ33o",
-      "title": "HSBC BWF World Tour Finals 2026 | Chen Yu Fei (CHN) [4] vs Tomoka Miyazaki (JPN) [5] | Semifinals",
-      "sport": "羽毛球",
-      "event": "BWF 世界巡回赛总决赛",
-      "kind": "集锦",
-      "published": "2026-12-12T05:36:09+00:00"
-    },
-    {
-      "id": "Dl20N4Fv2WE",
-      "title": "HSBC BWF World Tour Finals 2026 | Goh/Izzuddin (MAS) [1] vs Chen/Liu (CHN) [8] | Semifinals",
-      "sport": "羽毛球",
-      "event": "BWF 世界巡回赛总决赛",
-      "kind": "集锦",
-      "published": "2026-12-12T04:21:53+00:00"
-    },
-    {
-      "id": "Z_S-ZyedNdc",
-      "title": "SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GAME HIGHLIGHTS | December 11, 2026",
-      "sport": "篮球",
-      "event": "NBA 杯淘汰赛",
-      "kind": "集锦",
-      "published": "2026-12-12T04:05:39+00:00"
-    },
-    {
-      "id": "pFTNRP1SnKk",
-      "title": "HSBC BWF World Tour Finals 2026 | Akane Yamaguchi (JPN) [1] vs Wang Zhi Yi (CHN) [3] | Semifinals",
-      "sport": "羽毛球",
-      "event": "BWF 世界巡回赛总决赛",
-      "kind": "集锦",
-      "published": "2026-12-12T03:23:21+00:00"
+      "published": "2026-12-12T12:57:33+00:00"
     }
   ]
 }
