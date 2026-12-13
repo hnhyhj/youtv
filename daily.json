@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T04:31:31Z",
+  "generated": "2026-12-13T21:43:47Z",
   "events": [
     "NBA 杯淘汰赛",
     "BWF 世界巡回赛总决赛",
@@ -8,36 +8,60 @@
   ],
   "items": [
     {
-      "id": "nfUboUqX9WY",
-      "title": "HSBC BWF World Tour Finals 2026 | Anders Antonsen (DEN) [2] vs Lakshya Sen (IND) [6] | Semifinals",
-      "sport": "羽毛球",
-      "event": "BWF 世界巡回赛总决赛",
-      "kind": "集锦",
-      "published": "2026-12-12T15:54:58+00:00"
-    },
-    {
-      "id": "P6YRH5tB9Dg",
-      "title": "LIVE! | Day 5 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Semifinals",
+      "id": "KsEpi_OfBfo",
+      "title": "LIVE! | Day 5 | Infinity Arena I WTT Finals Hong Kong Presented by Hang Seng Bank 2026 | Finals",
       "sport": "乒乓球",
       "event": "WTT 总决赛",
       "kind": "集锦",
-      "published": "2026-12-12T15:36:57+00:00"
+      "published": "2026-12-13T15:31:55+00:00"
     },
     {
-      "id": "VbFz0mKiw3E",
-      "title": "HSBC BWF World Tour Finals 2026 | Baek/Lee (KOR) [8] vs Fukushima/Matsumoto (JPN) [2] | Semifinals",
+      "id": "Jm4aSQei8x4",
+      "title": "HSBC BWF World Tour Finals 2026 | Feng/Huang (CHN) [1] vs Gicquel/Delrue (FRA) [4] | Finals",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-12T14:56:13+00:00"
+      "published": "2026-12-13T12:18:07+00:00"
     },
     {
-      "id": "zsJi1suYkZU",
-      "title": "HSBC BWF World Tour Finals 2026 | Alwi Farhan (INA) [3] vs Chou Tien Chen (TPE) [7] | Semifinals",
+      "id": "ugCJYEHd4JQ",
+      "title": "HSBC BWF World Tour Finals 2026 | Alwi Farhan (INA) [3] vs Anders Antonsen (DEN) [2] | Finals",
       "sport": "羽毛球",
       "event": "BWF 世界巡回赛总决赛",
       "kind": "集锦",
-      "published": "2026-12-12T12:57:33+00:00"
+      "published": "2026-12-13T11:05:41+00:00"
+    },
+    {
+      "id": "AWKQfzbAOHE",
+      "title": "HSBC BWF World Tour Finals 2026 | Liu/Tan (CHN) [4] vs Fukushima/Matsumoto (JPN) [2] | Finals",
+      "sport": "羽毛球",
+      "event": "BWF 世界巡回赛总决赛",
+      "kind": "集锦",
+      "published": "2026-12-13T10:00:51+00:00"
+    },
+    {
+      "id": "Lp8OEheT2gg",
+      "title": "HSBC BWF World Tour Finals 2026 | Chen/Liu (CHN) [8] vs Kim/Seo (KOR) [2] | Finals",
+      "sport": "羽毛球",
+      "event": "BWF 世界巡回赛总决赛",
+      "kind": "集锦",
+      "published": "2026-12-13T08:19:24+00:00"
+    },
+    {
+      "id": "K971VgUDkJY",
+      "title": "HSBC BWF World Tour Finals 2026 | Wang Zhi Yi (CHN) [3] vs Chen Yu Fei (CHN) [4] | Finals",
+      "sport": "羽毛球",
+      "event": "BWF 世界巡回赛总决赛",
+      "kind": "集锦",
+      "published": "2026-12-13T07:19:38+00:00"
+    },
+    {
+      "id": "r9L8cEUGk84",
+      "title": "HSBC BWF World Tour Finals 2026 | Finals Preshow",
+      "sport": "羽毛球",
+      "event": "BWF 世界巡回赛总决赛",
+      "kind": "集锦",
+      "published": "2026-12-13T05:59:51+00:00"
     }
   ]
 }
