@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "about": "赛事日历：由 Claude 每周更新。每日列表脚本按这里的赛事去官方频道找当天的集锦和全场回放。",
   "words": {
     "include_any": [
@@ -144,6 +144,20 @@
       "note": "香港启德体育园启德主场馆；混双决赛 12/12，男女单决赛 12/13"
     },
     {
+      "name": "NBA Christmas Day Games",
+      "name_zh": "NBA 圣诞大战",
+      "sport": "篮球",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "channels": [
+        "UCWJ2lWNubArHWmf3FIHbfcQ"
+      ],
+      "match_any": [
+        "christmas"
+      ],
+      "note": "12/25 美国时间圣诞节常规赛焦点场次"
+    },
+    {
       "name": "United Cup 2027",
       "name_zh": "联合杯",
       "sport": "网球",
@@ -153,7 +167,41 @@
       "match_any": [
         "united cup"
       ],
-      "note": "珀斯、悉尼；12/31 开赛，决赛 1/10 在悉尼。官方频道待确认"
+      "note": "珀斯、悉尼；12/31 开赛，决赛 1/10 悉尼。官方频道待确认"
+    },
+    {
+      "name": "Australian Open 2027",
+      "name_zh": "澳大利亚网球公开赛",
+      "sport": "网球",
+      "start": "2027-01-11",
+      "end": "2027-01-31",
+      "channels": [
+        "UCeTKJSW1NTAkf27nNmjWt5A",
+        "UCbcxFkd6B9xUU54InHv4Tig",
+        "UCaBIVVpHjq6j3tSyxwTE-8Q"
+      ],
+      "match_any": [
+        "australian open",
+        "ao 2027"
+      ],
+      "note": "墨尔本；资格赛 1/11 起，正赛 1/17 开始，女单决赛 1/30，男单决赛 1/31"
+    },
+    {
+      "name": "NBA Paris Game & NBA Manchester Game 2027",
+      "name_zh": "NBA 欧洲赛（巴黎、曼彻斯特）",
+      "sport": "篮球",
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "channels": [
+        "UCWJ2lWNubArHWmf3FIHbfcQ"
+      ],
+      "match_any": [
+        "nba paris",
+        "nba manchester",
+        "paris game",
+        "manchester game"
+      ],
+      "note": "马刺 vs 鹈鹕：1/14 巴黎 Accor Arena，1/17 曼彻斯特 Co-op Live"
     }
   ],
   "sources": {
