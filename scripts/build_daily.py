@@ -31,6 +31,8 @@ MAX_ITEMS = 40          # 列表最多放多少个视频
 DAYS_AFTER_END = 2      # 赛事结束后还保留几天
 FALLBACK_HOURS = 72     # 没有赛事时，取最近多少小时的视频
 FALLBACK_PER_CHANNEL = 6
+KEEP_DAYS = 14          # 入选过的视频保留多少天（不是随时在看，6 小时一更新会错过）
+MAX_KEEP = 200          # 列表最多保留多少个
 
 
 def read_feed(url):
@@ -227,6 +229,14 @@ def main():
     items.sort(key=lambda x: x["published"], reverse=True)
     items = items[:MAX_ITEMS]
 
+    # 把以前入选过、还在 14 天内的视频接着留在列表里
+    try:
+        with open("daily.json", encoding="utf-8") as f:
+            old = json.load(f)
+    except (OSError, ValueError):
+        old = {}
+    items = keep_recent(items, old.get("items", []), words, now)
+
     out = {
         "date": today.isoformat(),
         "generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -234,17 +244,39 @@ def main():
         "items": items,
     }
     # 视频和赛事都没变，就不改文件，免得每 6 小时都多一条没意义的提交
-    try:
-        with open("daily.json", encoding="utf-8") as f:
-            old = json.load(f)
-        if old.get("items") == items and old.get("events") == active:
-            print("列表没有变化")
-            return
-    except (OSError, ValueError):
-        pass
+    if old.get("items") == items and old.get("events") == active:
+        print("列表没有变化")
+        return
     with open("daily.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     print("赛事：", active, "视频数：", len(items))
+
+
+def keep_recent(new_items, old_items, words, now):
+    """新挑出的视频 + 以前入选过的视频（上传 14 天内），去掉重复，新到旧排列"""
+    limit = now - timedelta(days=KEEP_DAYS)
+    out = []
+    ids = set()
+    games = set()
+    for it in new_items + old_items:
+        if it["id"] in ids:
+            continue
+        pub = datetime.fromisoformat(it["published"].replace("Z", "+00:00"))
+        if pub < limit:
+            continue
+        # 规则改过的话，旧视频也按新规则再筛一遍
+        if has_any(it["title"], words["exclude_any"]):
+            continue
+        if unwanted_women_basketball(it["sport"], it["title"], words):
+            continue
+        key = same_game_key(it["title"])
+        if key in games:
+            continue
+        ids.add(it["id"])
+        games.add(key)
+        out.append(it)
+    out.sort(key=lambda x: x["published"], reverse=True)
+    return out[:MAX_KEEP]
 
 
 def build_mixes(cal, channel_videos):
