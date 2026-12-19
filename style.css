@@ -44,3 +44,6 @@ h2{margin:6px 0 10px;font-size:22px}
 .resume:focus-visible{outline:4px solid var(--ink)}
 #probe{position:fixed;left:-10px;top:-10px;width:1px;height:1px;opacity:0;pointer-events:none}
 @media(max-width:860px){.wrap{grid-template-columns:1fr}.side{order:2}}
+
+.item.seen{opacity:.5}
+.probe-box{position:fixed;left:-500px;top:0;width:200px;height:120px;overflow:hidden}

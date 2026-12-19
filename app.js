@@ -91,6 +91,7 @@ function tune(i, pickVideoId) {
   pending = pickVideoId ? { videoId: pickVideoId, time: 0 } : load("sportsTV.pos." + c.id, null);
   save("sportsTV.lastChannel", c.id);
   blockedSkips = 0;
+  userPick = "";
   renderGuide();
   if (c.kind === "videos" && c.ids.length === 0) {
     if (player) { player.destroy(); player = null; }
@@ -187,6 +188,11 @@ setInterval(function () {
   lastPollTime = t;
   lastPollVid = vid;
   if (advancing && vid !== handledVid) onPlaying();
+  // 看到九成以上就算看过
+  if (advancing && vid === handledVid && !watched[vid]) {
+    const d = player.getDuration ? player.getDuration() : 0;
+    if (d > 0 && t >= d * 0.9) markWatched(vid);
+  }
 }, 1000);
 
 function onPlaying() {
@@ -262,6 +268,17 @@ function onPlaying() {
     }
   }
   blockedSkips = 0;
+
+  // 今日赛事：自动轮到的视频如果已经看过，就跳过（自己点的照样播）
+  if (!pending && c === DAILY && watched[data.video_id] && data.video_id !== userPick) {
+    if (batchLeft() > 0) {
+      setNow("跳过一个看过的视频…");
+      player.nextVideo();
+    } else {
+      nextBatch();
+    }
+    return;
+  }
 
   if (data.title) titles[data.video_id] = data.title;
   setNow(data.title);
@@ -377,9 +394,12 @@ function renderGuide() {
     let d = durations[id];
     if (!d && k === idx && fromPlayer && player.getDuration) d = player.getDuration();
     const isCur = k === idx;
-    const label = isCur ? (fromPlayer ? (playing ? "正在播放" : "即将播放（有广告会先播广告）") : "上次看到这里") : "";
-    sig += "|" + id + ":" + (title || "") + ":" + Math.round(d || 0);
-    html += '<button class="item' + (isCur ? ' on' : '') + '" data-k="' + k + '">' +
+    let label = isCur ? (fromPlayer ? (playing ? "正在播放" : "即将播放（有广告会先播广告）") : "上次看到这里") : "";
+    const seen = c === DAILY && !!watched[id];
+    if (!isCur && seen) label = "已看";
+    if (c === DAILY && batchExtra[id]) label = (label ? label + " · " : "") + "补充";
+    sig += "|" + id + ":" + (title || "") + ":" + Math.round(d || 0) + ":" + label;
+    html += '<button class="item' + (isCur ? ' on' : '') + (seen && !isCur ? ' seen' : '') + '" data-k="' + k + '">' +
       '<img src="https://i.ytimg.com/vi/' + esc(id) + '/mqdefault.jpg" alt="" loading="lazy">' +
       '<span>' + (label ? '<small>' + label + '</small>' : '') +
       esc(title || "（正在读取标题…）") +
@@ -628,6 +648,8 @@ document.getElementById("guide").addEventListener("click", function (e) {
   if (!item || !player || !player.playVideoAt) return;
   pending = null;
   freshAvailable = false;   // 自己选的节目，不要被“切到最新”打断
+  const ids = player.getPlaylist() || [];
+  userPick = ids[Number(item.dataset.k)] || "";   // 自己点的，看过也照样播
   player.playVideoAt(Number(item.dataset.k));
 });
 document.getElementById("full").onclick = function () {
@@ -662,26 +684,276 @@ document.getElementById("addForm").addEventListener("submit", function (e) {
 });
 
 // 读取今日赛事列表
+// ================= 今日赛事：记住看过的，每次 10 个，看完换一批 =================
+// 一批 = 今天的新视频里没看过的（最新的在前），不够 10 个就去各官方频道往前翻，补上没看过的比赛视频。
+// 这一批都看完，马上换下一批；GitHub 每 6 小时生成的列表里出现新视频时，新视频排到最前面。
+
+const BATCH_SIZE = 10;
+let watched = load("sportsTV.watched", {});      // 看过的视频：视频 ID → 看完的日期
+let userPick = "";                                // 在节目表里自己点的视频，看过也照样播
+let dailyItems = [];                              // daily.json 里的视频（新到旧）
+let batchExtra = load("sportsTV.batchExtra", {}); // 当前这批里“补充”进来的视频
+let calendar = null;                              // events.json：补充时去哪些频道、认哪些词
+const uploads = {};                               // 各频道的长视频列表：频道 ID → {ids, cursor}
+let building = false;
+
+function markWatched(id) {
+  watched[id] = new Date().toISOString().slice(0, 10);
+  // 只留最近 3000 个，免得越存越多
+  const keys = Object.keys(watched);
+  if (keys.length > 3000) {
+    keys.sort(function (x, y) { return watched[x] < watched[y] ? -1 : 1; });
+    for (let i = 0; i < keys.length - 3000; i++) delete watched[keys[i]];
+  }
+  save("sportsTV.watched", watched);
+  renderGuide();
+  if (current >= 0 && channels[current] === DAILY) {
+    DAILY.sub = dailySub();
+    renderList();
+  }
+}
+
+// 这一批里还有几个没看
+function batchLeft() {
+  let n = 0;
+  for (let i = 0; i < DAILY.ids.length; i++) {
+    if (!watched[DAILY.ids[i]]) n = n + 1;
+  }
+  return n;
+}
+
+function dailySub() {
+  if (DAILY.ids.length === 0) return building ? "正在挑选节目…" : "暂时没有节目";
+  let extra = 0;
+  for (let i = 0; i < DAILY.ids.length; i++) {
+    if (batchExtra[DAILY.ids[i]]) extra = extra + 1;
+  }
+  let text = "这一批 " + DAILY.ids.length + " 个，还剩 " + batchLeft() + " 个没看";
+  if (extra > 0) text = text + "（补充 " + extra + " 个）";
+  return text;
+}
+
+function setBatch(ids, extra) {
+  DAILY.ids = ids;
+  guideLists[DAILY.id] = ids;
+  batchExtra = extra;
+  save("sportsTV.batch", ids);
+  save("sportsTV.batchExtra", extra);
+  DAILY.sub = dailySub();
+  renderList();
+}
+
+// 换下一批：先放今天没看过的新视频，不够再补
+function nextBatch() {
+  if (building) return;
+  building = true;
+  DAILY.sub = dailySub();
+  renderList();
+  if (current >= 0 && channels[current] === DAILY) setNow("这一批看完了，正在挑选下一批…");
+  const picked = [];
+  const taken = {};
+  for (let i = 0; i < dailyItems.length && picked.length < BATCH_SIZE; i++) {
+    const id = dailyItems[i].id;
+    if (watched[id] || isBlocked(id) || taken[id]) continue;
+    picked.push(id);
+    taken[id] = true;
+  }
+  const finish = function (extraIds) {
+    const extra = {};
+    for (let i = 0; i < extraIds.length; i++) {
+      picked.push(extraIds[i]);
+      extra[extraIds[i]] = true;
+    }
+    building = false;
+    setBatch(picked, extra);
+    save("sportsTV.pos." + DAILY.id, null);   // 新的一批从第一个开始
+    if (current >= 0 && channels[current] === DAILY) {
+      if (picked.length > 0) tune(current);
+      else setNow("暂时没有没看过的比赛视频了，请先看别的台。");
+    }
+  };
+  if (picked.length >= BATCH_SIZE) finish([]);
+  else findExtra(BATCH_SIZE - picked.length, taken).then(finish, function () { finish([]); });
+}
+
+// ---- 补充：去各官方频道往前翻，挑没看过的比赛视频 ----
+
+function loadCalendar() {
+  if (calendar) return Promise.resolve(calendar);
+  return fetch("events.json?t=" + Date.now())
+    .then(function (r) { return r.json(); })
+    .then(function (c) { calendar = c; return c; });
+}
+
+function hasAny(text, words) {
+  text = text.toLowerCase();
+  for (let i = 0; i < words.length; i++) {
+    if (text.indexOf(words[i].toLowerCase()) >= 0) return true;
+  }
+  return false;
+}
+
+// 和 GitHub 那边挑视频的规则一样：像比赛视频、不是采访花絮、女篮只要中国队
+function wantTitle(title, d, words) {
+  if (!title) return false;
+  if (hasAny(title, words.exclude_any)) return false;
+  let include = d.include_any;
+  if (d.offseason) {
+    const md = new Date().toISOString().slice(5, 10);
+    const off = d.offseason;
+    const inside = off.from <= off.to ? (md >= off.from && md <= off.to) : (md >= off.from || md <= off.to);
+    if (inside) include = include.concat(off.include_any);
+  }
+  if (!hasAny(title, include)) return false;
+  if (d.sport === "篮球" && hasAny(title, words.women_any || []) && !hasAny(title, words.china_any || [])) return false;
+  return true;
+}
+
+// 用一个看不见的播放器载入频道的长视频列表（最多 200 个，新到旧），只拿视频 ID
+function waitYT() {
+  return new Promise(function (resolve) {
+    let tries = 0;
+    const timer = setInterval(function () {
+      tries = tries + 1;
+      if ((window.YT && YT.Player) || tries > 60) { clearInterval(timer); resolve(); }
+    }, 500);
+  });
+}
+
+async function loadUploads(channelId) {
+  if (uploads[channelId]) return uploads[channelId];
+  await waitYT();
+  return new Promise(function (resolve) {
+    // 每个频道用自己的隐藏播放器，几个频道可以同时读
+    const box = document.createElement("div");
+    box.className = "probe-box";
+    const holder = document.createElement("div");
+    holder.id = "up_" + channelId;
+    box.appendChild(holder);
+    document.body.appendChild(box);
+    let done = false;
+    let p = null;
+    const end = function () {
+      if (done) return;
+      done = true;
+      let ids = [];
+      try { ids = (p && p.getPlaylist && p.getPlaylist()) || []; } catch (e) {}
+      try { p.destroy(); } catch (e) {}
+      box.remove();
+      uploads[channelId] = { ids: ids, cursor: 0 };
+      resolve(uploads[channelId]);
+    };
+    p = new YT.Player(holder.id, {
+      width: 200, height: 120,
+      playerVars: { listType: "playlist", list: "UULF" + channelId.slice(2), autoplay: 0, mute: 1 },
+      events: {
+        onReady: function () {
+          try { p.mute(); } catch (e) {}
+          // 列表通常一两秒就载入了；每半秒看一次，最多等 8 秒
+          let tries = 0;
+          const timer = setInterval(function () {
+            tries = tries + 1;
+            let n = 0;
+            try { n = (p.getPlaylist() || []).length; } catch (e) {}
+            if (n > 0 || tries > 16) { clearInterval(timer); end(); }
+          }, 500);
+        },
+        onError: function () { end(); }
+      }
+    });
+    setTimeout(end, 15000);
+  });
+}
+
+function fetchTitle(id) {
+  if (titles[id]) return Promise.resolve(titles[id]);
+  return fetch("https://www.youtube.com/oembed?format=json&url=" + encodeURIComponent("https://www.youtube.com/watch?v=" + id))
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) {
+      const t = (j && j.title) ? j.title : "";
+      if (t) titles[id] = t;
+      return t;
+    })
+    .catch(function () { return ""; });
+}
+
+// 各频道轮流出一个，凑够 need 个；每个频道最多往前翻 60 个视频
+async function findExtra(need, taken) {
+  const cal = await loadCalendar();
+  const defs = cal.defaults;
+  const jobs = [];
+  for (let i = 0; i < defs.length; i++) jobs.push(loadUploads(defs[i].channel));
+  const pools = await Promise.all(jobs);
+  const found = [];
+  let progress = true;
+  while (found.length < need && progress) {
+    progress = false;
+    for (let i = 0; i < defs.length && found.length < need; i++) {
+      const up = pools[i];
+      // 先一次读出接下来 12 个视频的标题（同时读，快一些）
+      const ahead = [];
+      for (let k = up.cursor; k < up.ids.length && k < up.cursor + 12 && k < 60; k++) ahead.push(fetchTitle(up.ids[k]));
+      await Promise.all(ahead);
+      while (up.cursor < up.ids.length && up.cursor < 60) {
+        const id = up.ids[up.cursor];
+        up.cursor = up.cursor + 1;
+        progress = true;
+        if (watched[id] || taken[id] || isBlocked(id)) continue;
+        const title = await fetchTitle(id);
+        if (wantTitle(title, defs[i], cal.words)) {
+          found.push(id);
+          taken[id] = true;
+          break;
+        }
+      }
+    }
+  }
+  save("sportsTV.titles", titles);
+  return found;
+}
+
 function loadDaily() {
   fetch("daily.json?t=" + Date.now())
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       if (!d || !d.items) { DAILY.sub = "列表还没生成"; renderList(); return; }
-      const ids = [];
-      const sports = [];
+      dailyItems = d.items;
       for (let i = 0; i < d.items.length; i++) {
         const it = d.items[i];
-        ids.push(it.id);
         if (it.title && !titles[it.id]) titles[it.id] = it.title;
-        let have = false;
-        for (let j = 0; j < sports.length; j++) { if (sports[j] === it.sport) have = true; }
-        if (!have) sports.push(it.sport);
       }
-      DAILY.ids = ids;
-      guideLists[DAILY.id] = ids;
-      if (ids.length === 0) DAILY.sub = "今天暂时没有视频";
-      else DAILY.sub = ids.length + " 个视频 · " + sports.join("、");
-      renderList();
+      // 上次的一批（刷新网页后接着用）
+      if (DAILY.ids.length === 0) {
+        const saved = load("sportsTV.batch", []);
+        if (saved.length > 0) setBatch(saved, batchExtra);
+      }
+      // 今天新出、没看过、也不在这一批里的视频
+      const fresh = [];
+      for (let i = 0; i < d.items.length; i++) {
+        const id = d.items[i].id;
+        if (!watched[id] && !isBlocked(id) && DAILY.ids.indexOf(id) < 0) fresh.push(id);
+      }
+      if (DAILY.ids.length === 0 || batchLeft() === 0) {
+        nextBatch();
+        return;
+      }
+      if (fresh.length > 0) {
+        // 新视频排到最前面，这一批里没看过的接在后面，凑满 10 个
+        const ids = fresh.slice(0, BATCH_SIZE);
+        const extra = {};
+        for (let i = 0; i < DAILY.ids.length && ids.length < BATCH_SIZE; i++) {
+          const id = DAILY.ids[i];
+          if (watched[id] || ids.indexOf(id) >= 0) continue;
+          ids.push(id);
+          if (batchExtra[id]) extra[id] = true;
+        }
+        setBatch(ids, extra);
+        // 正在看今日赛事：当前视频看完后，切到新的一批（从最新的开始）
+        if (current >= 0 && channels[current] === DAILY && player) freshAvailable = true;
+      } else {
+        DAILY.sub = dailySub();
+        renderList();
+      }
       afterListLoaded(DAILY);
     })
     .catch(function () { DAILY.sub = "列表读取失败"; renderList(); });
