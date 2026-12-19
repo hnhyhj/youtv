@@ -15,7 +15,9 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-RSS_URL = "https://www.youtube.com/feeds/videos.xml?channel_id="
+# 读频道的“普通长视频”列表（UULF 开头），不读全部上传。
+# NBA 这类频道每天发大量 Shorts，全部上传的最新 15 个几乎全是 Shorts，比赛集锦会被挤掉。
+RSS_URL = "https://www.youtube.com/feeds/videos.xml?playlist_id="
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
     "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -29,7 +31,7 @@ FALLBACK_PER_CHANNEL = 6
 
 def read_channel(channel_id):
     """读一个频道的最新视频清单，返回 [{id, title, published, is_short}]"""
-    req = urllib.request.Request(RSS_URL + channel_id, headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(RSS_URL + "UULF" + channel_id[2:], headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         root = ET.fromstring(resp.read())
     videos = []
