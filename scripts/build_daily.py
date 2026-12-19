@@ -92,6 +92,19 @@ def looks_like_match(title, words):
     return has_any(title, words["include_any"])
 
 
+def offseason_words(d, today):
+    """休赛期（例如网球 11-24 到 12-30）额外收年度盘点、十佳球这类视频；日期段可以跨年"""
+    off = d.get("offseason")
+    if not off:
+        return []
+    md = today.strftime("%m-%d")
+    if off["from"] <= off["to"]:
+        inside = off["from"] <= md <= off["to"]
+    else:
+        inside = md >= off["from"] or md <= off["to"]
+    return off["include_any"] if inside else []
+
+
 def unwanted_women_basketball(sport, title, words):
     """女子篮球不要，除非是中国队的比赛"""
     if sport != "篮球":
@@ -180,6 +193,7 @@ def main():
         since = now - timedelta(hours=FALLBACK_HOURS)
         for d in cal["defaults"]:
             count = 0
+            include = d["include_any"] + offseason_words(d, today)
             for v in channel_videos(d["channel"]):
                 if count >= FALLBACK_PER_CHANNEL:
                     break
@@ -190,7 +204,7 @@ def main():
                     continue
                 if has_any(v["title"], words["exclude_any"]):
                     continue
-                if not has_any(v["title"], d["include_any"]):
+                if not has_any(v["title"], include):
                     continue
                 if unwanted_women_basketball(d["sport"], v["title"], words):
                     continue

@@ -36,7 +36,8 @@
       "中国",
       "🇨🇳"
     ],
-    "_说明": "篮球：标题里有 women_any 的词就去掉，除非同时有 china_any 的词（中国女篮的比赛保留）"
+    "_说明": "篮球：标题里有 women_any 的词就去掉，除非同时有 china_any 的词（中国女篮的比赛保留）",
+    "_休赛期": "defaults 里的 offseason：在这段日期（月-日）里，额外收年度盘点、十佳球这类视频"
   },
   "defaults": [
     {
@@ -53,7 +54,23 @@
       "channel_name": "Tennis TV",
       "include_any": [
         "highlights"
-      ]
+      ],
+      "offseason": {
+        "from": "11-24",
+        "to": "12-30",
+        "include_any": [
+          "top 10",
+          "top 5",
+          "best",
+          "season",
+          "year in review",
+          "moments",
+          "plays",
+          "shots",
+          "points",
+          "every "
+        ]
+      }
     },
     {
       "sport": "羽毛球",
@@ -61,7 +78,23 @@
       "channel_name": "BWF TV",
       "include_any": [
         "highlights"
-      ]
+      ],
+      "offseason": {
+        "from": "12-15",
+        "to": "01-05",
+        "include_any": [
+          "top 10",
+          "top 5",
+          "best",
+          "season",
+          "year in review",
+          "moments",
+          "plays",
+          "shots",
+          "points",
+          "every "
+        ]
+      }
     },
     {
       "sport": "乒乓球",
@@ -69,7 +102,23 @@
       "channel_name": "WTT",
       "include_any": [
         "highlights"
-      ]
+      ],
+      "offseason": {
+        "from": "12-15",
+        "to": "01-05",
+        "include_any": [
+          "top 10",
+          "top 5",
+          "best",
+          "season",
+          "year in review",
+          "moments",
+          "plays",
+          "shots",
+          "points",
+          "every "
+        ]
+      }
     },
     {
       "sport": "网球",
@@ -78,7 +127,23 @@
       "include_any": [
         "highlights",
         " vs"
-      ]
+      ],
+      "offseason": {
+        "from": "11-24",
+        "to": "12-30",
+        "include_any": [
+          "top 10",
+          "top 5",
+          "best",
+          "season",
+          "year in review",
+          "moments",
+          "plays",
+          "shots",
+          "points",
+          "every "
+        ]
+      }
     },
     {
       "sport": "篮球",
