@@ -92,6 +92,7 @@ function tune(i, pickVideoId) {
   save("sportsTV.lastChannel", c.id);
   blockedSkips = 0;
   userPick = "";
+  switchOnEnd = false;
   renderGuide();
   if (c.kind === "videos" && c.ids.length === 0) {
     if (player) { player.destroy(); player = null; }
@@ -110,6 +111,12 @@ function tune(i, pickVideoId) {
         break;
       }
     }
+  }
+  // 今日赛事：上次的位置如果已经看过，就从后面第一个没看过的开始，免得先看一段广告再跳过
+  if (c === DAILY) {
+    const k = nextUnwatched(startIndex, true);
+    if (k !== startIndex) { pending = null; startSec = 0; }
+    if (k >= 0) startIndex = k;
   }
   makePlayer(playerSource(c, usingAll), startIndex, startSec);
   setTimeout(refreshGuide, 3000);
@@ -171,6 +178,7 @@ let lastPollTime = -1;
 let lastPollVid = "";
 
 function onState(e) {
+  if (e.data === YT.PlayerState.ENDED) { onEnded(); return; }
   if (e.data !== YT.PlayerState.PLAYING) return;
   const vid = player.getVideoData().video_id;
   if (vid && vid !== handledVid) onPlaying();
@@ -710,6 +718,41 @@ function markWatched(id) {
   if (current >= 0 && channels[current] === DAILY) {
     DAILY.sub = dailySub();
     renderList();
+    // 这一批都看过了：现在就挑好下一批，等当前视频播完再换
+    if (batchLeft() === 0 && DAILY.ids.indexOf(id) >= 0) nextBatch(true);
+  }
+}
+
+// 从第 from 个开始（includeSelf 为 true 时包括它自己）往后找第一个没看过的，找不到返回 -1
+function nextUnwatched(from, includeSelf) {
+  const ids = DAILY.ids;
+  for (let step = includeSelf ? 0 : 1; step <= ids.length; step++) {
+    const k = (from + step) % ids.length;
+    if (!watched[ids[k]] && !isBlocked(ids[k])) return k;
+  }
+  return -1;
+}
+
+// 一个视频播完：今日赛事要换批就换；下一个已经看过的话，直接跳到下一个没看过的
+let switchOnEnd = false;
+function onEnded() {
+  if (current < 0 || channels[current] !== DAILY || !player) return;
+  if (switchOnEnd) {
+    switchOnEnd = false;
+    tune(current);
+    return;
+  }
+  // 播放器里的顺序是从开播的那个转了一圈的，按视频 ID 找回在这一批里的位置
+  const vid = player.getVideoData().video_id;
+  const here = DAILY.ids.indexOf(vid);
+  if (here < 0) return;
+  if (batchLeft() === 0) { nextBatch(); return; }
+  const k = nextUnwatched(here, false);
+  const order = player.getPlaylist() || [];
+  const next = order[(order.indexOf(vid) + 1) % order.length];
+  if (k >= 0 && DAILY.ids[k] !== next) {
+    const at = order.indexOf(DAILY.ids[k]);
+    if (at >= 0) player.playVideoAt(at);
   }
 }
 
@@ -744,12 +787,12 @@ function setBatch(ids, extra) {
 }
 
 // 换下一批：先放今天没看过的新视频，不够再补
-function nextBatch() {
+function nextBatch(later) {
   if (building) return;
   building = true;
   DAILY.sub = dailySub();
   renderList();
-  if (current >= 0 && channels[current] === DAILY) setNow("这一批看完了，正在挑选下一批…");
+  if (!later && current >= 0 && channels[current] === DAILY) setNow("这一批看完了，正在挑选下一批…");
   const picked = [];
   const taken = {};
   for (let i = 0; i < dailyItems.length && picked.length < BATCH_SIZE; i++) {
@@ -768,8 +811,9 @@ function nextBatch() {
     setBatch(picked, extra);
     save("sportsTV.pos." + DAILY.id, null);   // 新的一批从第一个开始
     if (current >= 0 && channels[current] === DAILY) {
-      if (picked.length > 0) tune(current);
-      else setNow("暂时没有没看过的比赛视频了，请先看别的台。");
+      if (picked.length === 0) setNow("暂时没有没看过的比赛视频了，请先看别的台。");
+      else if (later && player) switchOnEnd = true;   // 当前视频播完再换
+      else tune(current);
     }
   };
   if (picked.length >= BATCH_SIZE) finish([]);
@@ -948,8 +992,8 @@ function loadDaily() {
           if (batchExtra[id]) extra[id] = true;
         }
         setBatch(ids, extra);
-        // 正在看今日赛事：当前视频看完后，切到新的一批（从最新的开始）
-        if (current >= 0 && channels[current] === DAILY && player) freshAvailable = true;
+        // 正在看今日赛事：当前视频播完后，换成新的一批（从最新的开始）
+        if (current >= 0 && channels[current] === DAILY && player) switchOnEnd = true;
       } else {
         DAILY.sub = dailySub();
         renderList();
