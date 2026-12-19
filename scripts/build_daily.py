@@ -15,9 +15,13 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-# 读频道的“普通长视频”列表（UULF 开头），不读全部上传。
-# NBA 这类频道每天发大量 Shorts，全部上传的最新 15 个几乎全是 Shorts，比赛集锦会被挤掉。
-RSS_URL = "https://www.youtube.com/feeds/videos.xml?playlist_id="
+# 每个频道读两份清单（各是最新 15 个），合在一起：
+# 1. 长视频列表（UULF 开头）：没有 Shorts。NBA 这类频道每天发大量 Shorts，只读全部上传的话比赛集锦会被挤掉
+# 2. 全部上传：长视频列表里不含首映和直播回放（例如 Tennis TV 的年度集锦、海峰棋院的整盘直播），要从这里补
+FEED_URLS = [
+    "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF{rest}",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UC{rest}",
+]
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
     "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -29,9 +33,9 @@ FALLBACK_HOURS = 72     # 没有赛事时，取最近多少小时的视频
 FALLBACK_PER_CHANNEL = 6
 
 
-def read_channel(channel_id):
-    """读一个频道的最新视频清单，返回 [{id, title, published, is_short}]"""
-    req = urllib.request.Request(RSS_URL + "UULF" + channel_id[2:], headers={"User-Agent": "Mozilla/5.0"})
+def read_feed(url):
+    """读一份 RSS 清单，返回 [{id, title, published, is_short}]"""
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         root = ET.fromstring(resp.read())
     videos = []
@@ -50,6 +54,26 @@ def read_channel(channel_id):
             "published": published,
             "is_short": "/shorts/" in link,
         })
+    return videos
+
+
+def read_channel(channel_id):
+    """读一个频道的两份清单，去掉重复的和 Shorts，按上传时间排，最新的在前"""
+    rest = channel_id[2:]
+    found = {}
+    errors = 0
+    for url in FEED_URLS:
+        try:
+            for v in read_feed(url.format(rest=rest)):
+                if not v["is_short"] and v["id"] not in found:
+                    found[v["id"]] = v
+        except Exception as e:
+            errors += 1
+            print("读取清单失败", url.format(rest=rest), e)
+    if errors == len(FEED_URLS):
+        raise RuntimeError("两份清单都没读到")
+    videos = list(found.values())
+    videos.sort(key=lambda x: x["published"], reverse=True)
     return videos
 
 
