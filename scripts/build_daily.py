@@ -66,6 +66,15 @@ def looks_like_match(title, words):
     return has_any(title, words["include_any"])
 
 
+def unwanted_women_basketball(sport, title, words):
+    """女子篮球不要，除非是中国队的比赛"""
+    if sport != "篮球":
+        return False
+    if not has_any(title, words.get("women_any", [])):
+        return False
+    return not has_any(title, words.get("china_any", []))
+
+
 def same_game_key(title):
     """同一场比赛的普通版和加长版，去掉 EXTENDED 字样后标题一样"""
     t = title.lower()
@@ -120,6 +129,8 @@ def main():
                     continue
                 if not looks_like_match(v["title"], words):
                     continue
+                if unwanted_women_basketball(ev["sport"], v["title"], words):
+                    continue
                 # 只要赛事开始以后上传的
                 pub = datetime.fromisoformat(v["published"].replace("Z", "+00:00"))
                 if pub.date() < start:
@@ -154,6 +165,8 @@ def main():
                 if has_any(v["title"], words["exclude_any"]):
                     continue
                 if not has_any(v["title"], d["include_any"]):
+                    continue
+                if unwanted_women_basketball(d["sport"], v["title"], words):
                     continue
                 key = same_game_key(v["title"])
                 if key in games:

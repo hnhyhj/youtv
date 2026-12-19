@@ -22,7 +22,21 @@
       "draw ceremony",
       "podcast",
       "mic'd up"
-    ]
+    ],
+    "women_any": [
+      "women",
+      "woman",
+      "wnba",
+      "女子",
+      "女篮"
+    ],
+    "china_any": [
+      "china",
+      "chn",
+      "中国",
+      "🇨🇳"
+    ],
+    "_说明": "篮球：标题里有 women_any 的词就去掉，除非同时有 china_any 的词（中国女篮的比赛保留）"
   },
   "defaults": [
     {
