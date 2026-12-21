@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "about": "赛事日历：由 Claude 每周更新。每日列表脚本按这里的赛事去官方频道找当天的集锦和全场回放。",
   "words": {
     "include_any": [
@@ -168,59 +168,17 @@
   ],
   "events": [
     {
-      "name": "9th Wu Qingyuan Cup World Women's Go Championship",
-      "name_zh": "吴清源杯世界女子围棋公开赛",
+      "name": "2nd Shinhan Bank World Kiseon Championship",
+      "name_zh": "新韩银行世界棋仙战",
       "sport": "围棋",
-      "start": "2026-12-03",
-      "end": "2026-12-10",
+      "start": "2026-12-17",
+      "end": "2026-12-23",
       "channels": [],
       "match_any": [
-        "吴清源杯",
-        "wu qingyuan"
+        "棋仙战",
+        "棋仙戰"
       ],
-      "note": "第九届总决赛，福州；三番棋决赛 12/8 起。YouTube 无稳定官方来源"
-    },
-    {
-      "name": "Emirates NBA Cup Knockout Rounds",
-      "name_zh": "NBA 杯淘汰赛",
-      "sport": "篮球",
-      "start": "2026-12-04",
-      "end": "2026-12-11",
-      "channels": [
-        "UCWJ2lWNubArHWmf3FIHbfcQ"
-      ],
-      "match_any": [
-        "nba cup"
-      ],
-      "note": "四分之一决赛 12/4–5，半决赛 12/8–9（主场），冠军赛 12/11 印第安纳波利斯 Hinkle Fieldhouse"
-    },
-    {
-      "name": "BWF World Tour Finals 2026",
-      "name_zh": "BWF 世界巡回赛总决赛",
-      "sport": "羽毛球",
-      "start": "2026-12-09",
-      "end": "2026-12-13",
-      "channels": [
-        "UChh-akEbUM8_6ghGVnJd6cQ"
-      ],
-      "match_any": [
-        "world tour finals"
-      ],
-      "note": "杭州；小组赛 12/9–11，半决赛 12/12，决赛 12/13"
-    },
-    {
-      "name": "WTT Finals Hong Kong 2026",
-      "name_zh": "WTT 总决赛",
-      "sport": "乒乓球",
-      "start": "2026-12-09",
-      "end": "2026-12-13",
-      "channels": [
-        "UC9ckyA_A3MfXUa0ttxMoIZw"
-      ],
-      "match_any": [
-        "wtt finals"
-      ],
-      "note": "香港启德体育园启德主场馆；混双决赛 12/12，男女单决赛 12/13"
+      "note": "第二届，首尔；12/17 开幕，32 强至半决赛 12/18–23，决赛三番棋 2027/1/27–29。YouTube 无稳定官方来源"
     },
     {
       "name": "NBA Christmas Day Games",
@@ -234,19 +192,19 @@
       "match_any": [
         "christmas"
       ],
-      "note": "12/25 美国时间圣诞节常规赛焦点场次"
+      "note": "美国时间 12/25 五场：马刺 vs 尼克斯、热火 vs 凯尔特人、76人 vs 湖人、雷霆 vs 森林狼、掘金 vs 勇士"
     },
     {
       "name": "United Cup 2027",
       "name_zh": "联合杯",
       "sport": "网球",
-      "start": "2026-12-31",
+      "start": "2027-01-01",
       "end": "2027-01-10",
       "channels": [],
       "match_any": [
         "united cup"
       ],
-      "note": "珀斯、悉尼；12/31 开赛，决赛 1/10 悉尼。官方频道待确认"
+      "note": "珀斯、悉尼；1/1 开赛，半决赛 1/9，决赛 1/10 悉尼。官方频道待确认"
     },
     {
       "name": "Australian Open 2027",
@@ -266,6 +224,21 @@
       "note": "墨尔本；资格赛 1/11 起，正赛 1/17 开始，女单决赛 1/30，男单决赛 1/31"
     },
     {
+      "name": "Badminton Asia Mixed Team Championships 2027",
+      "name_zh": "亚洲羽毛球混合团体锦标赛",
+      "sport": "羽毛球",
+      "start": "2027-01-12",
+      "end": "2027-01-17",
+      "channels": [
+        "UCVWheF3rns7z5jNS2luqOyQ"
+      ],
+      "match_any": [
+        "mixed team championships",
+        "bamtc"
+      ],
+      "note": "青岛；1/12–17"
+    },
+    {
       "name": "NBA Paris Game & NBA Manchester Game 2027",
       "name_zh": "NBA 欧洲赛（巴黎、曼彻斯特）",
       "sport": "篮球",
@@ -281,6 +254,35 @@
         "manchester game"
       ],
       "note": "马刺 vs 鹈鹕：1/14 巴黎 Accor Arena，1/17 曼彻斯特 Co-op Live"
+    },
+    {
+      "name": "WTT Champions Shanghai 2027",
+      "name_zh": "WTT 冠军赛上海站",
+      "sport": "乒乓球",
+      "start": "2027-01-19",
+      "end": "2027-01-24",
+      "channels": [
+        "UC9ckyA_A3MfXUa0ttxMoIZw"
+      ],
+      "match_any": [
+        "champions shanghai",
+        "wtt champions"
+      ],
+      "note": "上海东方体育中心；2027 赛季首站，1/19–24"
+    },
+    {
+      "name": "PETRONAS Malaysia Open 2027",
+      "name_zh": "马来西亚羽毛球公开赛",
+      "sport": "羽毛球",
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "channels": [
+        "UChh-akEbUM8_6ghGVnJd6cQ"
+      ],
+      "match_any": [
+        "malaysia open"
+      ],
+      "note": "吉隆坡 Unifi Arena；超级 1000，1/21–31，共 11 天"
     }
   ],
   "sources": {
