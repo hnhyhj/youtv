@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "about": "赛事日历：由 Claude 每周更新。每日列表脚本按这里的赛事去官方频道找当天的集锦和全场回放。",
   "words": {
     "include_any": [
@@ -200,11 +200,14 @@
       "sport": "网球",
       "start": "2027-01-01",
       "end": "2027-01-10",
-      "channels": [],
+      "channels": [
+        "UCbcxFkd6B9xUU54InHv4Tig",
+        "UCaBIVVpHjq6j3tSyxwTE-8Q"
+      ],
       "match_any": [
         "united cup"
       ],
-      "note": "珀斯、悉尼；1/1 开赛，半决赛 1/9，决赛 1/10 悉尼。官方频道待确认"
+      "note": "珀斯、悉尼；1/1 开赛，半决赛 1/9，决赛 1/10 悉尼。暂用 Tennis TV、WTA 频道，United Cup 自己的官方频道待确认"
     },
     {
       "name": "Australian Open 2027",
@@ -283,6 +286,20 @@
         "malaysia open"
       ],
       "note": "吉隆坡 Unifi Arena；超级 1000，1/21–31，共 11 天"
+    },
+    {
+      "name": "2nd Shinhan Bank World Kiseon Championship Final",
+      "name_zh": "新韩银行世界棋仙战决赛",
+      "sport": "围棋",
+      "start": "2027-01-27",
+      "end": "2027-01-29",
+      "channels": [],
+      "match_any": [
+        "棋仙战",
+        "棋仙戰",
+        "기선전"
+      ],
+      "note": "决赛三番棋：申真谞 vs 申旻埈。YouTube 无稳定官方来源"
     }
   ],
   "sources": {
