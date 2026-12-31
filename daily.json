@@ -1,15 +1,23 @@
 {
   "date": "2026-12-31",
-  "generated": "2026-12-31T06:29:25Z",
+  "generated": "2026-12-31T19:53:47Z",
   "events": [],
   "items": [
     {
-      "id": "BSvSyElUxLg",
-      "title": "ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
+      "id": "AGF-zIvNwKU",
+      "title": "EXTENDED: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
       "sport": "篮球",
       "event": "NBA 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-31T05:55:50+00:00"
+      "published": "2026-12-31T06:28:13+00:00"
+    },
+    {
+      "id": "k4xWkPic_MM",
+      "title": "EXTENDED: 76ERS at SUNS | FULL GAME HIGHLIGHTS | December 30, 2026",
+      "sport": "篮球",
+      "event": "NBA 最新集锦",
+      "kind": "集锦",
+      "published": "2026-12-31T06:17:04+00:00"
     },
     {
       "id": "FEWicRHzk0g",
@@ -20,12 +28,12 @@
       "published": "2026-12-31T05:13:14+00:00"
     },
     {
-      "id": "rzyzZ4ZIfd4",
-      "title": "76ERS at SUNS | FULL GAME HIGHLIGHTS | December 30, 2026",
-      "sport": "篮球",
-      "event": "NBA 最新集锦",
+      "id": "zryA1IkQTag",
+      "title": "Season's Best 2026 | Celebrating the BWF Player of the Year Award Winners",
+      "sport": "羽毛球",
+      "event": "BWF TV 最新集锦",
       "kind": "集锦",
-      "published": "2026-12-31T05:06:16+00:00"
+      "published": "2026-12-31T05:00:11+00:00"
     },
     {
       "id": "taagTe4a6og",
@@ -938,54 +946,6 @@
       "event": "NBA 最新集锦",
       "kind": "集锦",
       "published": "2026-12-18T03:00:48+00:00"
-    },
-    {
-      "id": "7Oqh8HuQrQE",
-      "title": "Tennis Perfection? 😮‍💨 | Jannik Sinner: Top 10 Shots Of 2026!",
-      "sport": "网球",
-      "event": "Tennis TV 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-17T17:00:13+00:00"
-    },
-    {
-      "id": "7S4OA6AL8oM",
-      "title": "2026最冷局：申真谞竟被94年无名老将打爆！极品烧脑名局！【明玥谈棋】",
-      "sport": "围棋",
-      "event": "明玥谈棋 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-17T10:00:37+00:00"
-    },
-    {
-      "id": "TMOucICiE7A",
-      "title": "Top 10 Points | Presented by DHS | #WTTPanagyurishte 2026",
-      "sport": "乒乓球",
-      "event": "WTT 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-17T08:00:20+00:00"
-    },
-    {
-      "id": "1LIwMFXKNYY",
-      "title": "BK KVIS Pardubice v BC Juventus Utena | Extended Highlights | #BasketballCL 2026-27",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-17T07:00:30+00:00"
-    },
-    {
-      "id": "4ojWCI85aS8",
-      "title": "Falco-Vulcano Szombathely v Windrose Giants Antwerp | Extended Highlights | #BasketballCL 2026-27",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-17T07:00:27+00:00"
-    },
-    {
-      "id": "fAi5URHnnew",
-      "title": "FC Porto v Bnei Penlink Herzliya | Extended Highlights | #BasketballCL 2026-27",
-      "sport": "篮球",
-      "event": "FIBA 最新集锦",
-      "kind": "集锦",
-      "published": "2026-12-17T07:00:25+00:00"
     }
   ]
 }
